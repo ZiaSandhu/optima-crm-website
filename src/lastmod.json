@@ -1,0 +1,46 @@
+{
+ "brokerage-platform": {
+  "date": "2026-12-18",
+  "hash": "e4a01806695d6c71"
+ },
+ "contact": {
+  "date": "2026-12-18",
+  "hash": "f18543e4f1d2059f"
+ },
+ "delete-account": {
+  "date": "2026-12-18",
+  "hash": "6c088b5912727bb7"
+ },
+ "developer-platform": {
+  "date": "2026-12-18",
+  "hash": "8439bbc22d27175d"
+ },
+ "home": {
+  "date": "2026-12-18",
+  "hash": "6b70b206c6b3d8b5"
+ },
+ "lead-management": {
+  "date": "2026-12-18",
+  "hash": "0b47e103d47c46bc"
+ },
+ "marketing": {
+  "date": "2026-12-18",
+  "hash": "71e0c754284212d0"
+ },
+ "mobile-apps": {
+  "date": "2026-12-18",
+  "hash": "f7312df374a6dba8"
+ },
+ "privacy-policy": {
+  "date": "2026-12-18",
+  "hash": "015b4437fe504d01"
+ },
+ "property-management": {
+  "date": "2026-12-18",
+  "hash": "800c7a72e52db085"
+ },
+ "terms": {
+  "date": "2026-12-18",
+  "hash": "ab39792367e1f092"
+ }
+}

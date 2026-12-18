@@ -1,0 +1,20 @@
+# Start or update:   docker compose up -d --build
+# Live log:          docker compose logs -f
+services:
+  web:
+    build: .
+    image: optima-crm-website
+    container_name: optima-crm-website
+    restart: unless-stopped
+    env_file: server/.env
+    environment:
+      # inside the container the server must listen on all addresses; these win over server/.env
+      HOST: 0.0.0.0
+      PORT: 3107
+      SITE_DIR: dist
+      # how this site's demo requests are marked in Optima CRM, and the addresses it may be opened from
+      CRM_SOURCE: ${CRM_SOURCE:-optima-crm-website}
+      ALLOWED_ORIGINS: ${SITE_ORIGINS:-https://me.optima-crm.com}
+    ports:
+      # reachable only from this server (for Nginx in front). Change the first number if 3110 is taken
+      - "127.0.0.1:${WEB_PORT:-3110}:3107"
